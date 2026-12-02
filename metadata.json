@@ -1,0 +1,6 @@
+{
+  "name": "Analytics Studio — Data Visualization Dashboard",
+  "description": "Interactive data visualization and analytics workbench supporting CSV/Excel uploads, data cleaning, statistical charts, Tableau exports, and PDF/CSV reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
